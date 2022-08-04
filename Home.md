@@ -1,0 +1,1 @@
+For implementation of the page please see what page type you are using and the exact guide on editing that template with specific guides on making the website work perfectly!
