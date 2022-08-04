@@ -7,7 +7,7 @@
 
 ### 1. Step One: Download the template
 Download the template off github or copy & paste the template into a blank .html file. 
-[[https://raw.githubusercontent.com/not3oF/simple-referral-page/main/fanatical/index.html][The Template]]
+[https://raw.githubusercontent.com/not3oF/simple-referral-page/main/fanatical/index.html](The template)
 
 ### 2. Step Two: Open up your Affiliate dashboard
 For this guide, we are using Tapfiliate's dashboard. These steps may change when using CJ.
