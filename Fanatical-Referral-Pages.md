@@ -59,12 +59,12 @@ Read the comments and if you need to edit something from that line, edit it and 
 Double-click on your site, then see if it redirects you. If it does not see if there are any other problems.
 If it does redirect you to the proper site, you should upload this to your web server / web host.
 
-After you've got the site up, post a discord message like this `https://3of.org/fanatical/usdbonus/` and wait to it to read the embed.
+After you've got the site up, post a discord message like this `https://3of.org/fanatical/usdbonus/` and wait for it to display the embed!
 The embed should look like this on discord:
 
 ![Discord Embed](https://nextdaygaming.net/lib/img/supposed.png)
 
-You can continue along if you want to edit more of the page but
+You can continue along if you want to edit more of the page, but your page is pretty much already done!
 
 ### 6. Changing the title of the site
 Select a good title for your website. This will be shown on the browser tab.
