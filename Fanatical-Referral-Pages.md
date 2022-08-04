@@ -54,6 +54,18 @@ Read the comments that are in the code. You can figure out it's a comment as it 
 
 Read the comments and if you need to edit something from that line, edit it and remove the comment
 
+**Your site should now be finished!**
+
+Double-click on your site, then see if it redirects you. If it does not see if there are any other problems.
+If it does redirect you to the proper site, you should upload this to your web server / web host.
+
+After you've got the site up, post a discord message like this `https://3of.org/fanatical/usdbonus/` and wait to it to read the embed.
+The embed should look like this on discord:
+
+![Discord Embed](https://nextdaygaming.net/lib/img/supposed.png)
+
+You can continue along if you want to edit more of the page but
+
 ### 6. Changing the title of the site
 Select a good title for your website. This will be shown on the browser tab.
 Some good ideas could be `Redirecting....` or `Redirecting to Fanatical`.
@@ -77,12 +89,5 @@ In the content part, edit the number from 2 to anything you want. The numbers go
 and so on.
 
 We suggest you to keep it between 0-2 seconds.
-
-### 8. Hosting it.
-Open up the file by double-clicking it and see if it opens up and redirects you to the link you provided.
-
-Afterwards host it on your favorite web hosting platform like github.io
-
-# Thanks for reading and hopefully this works for you
 
 
